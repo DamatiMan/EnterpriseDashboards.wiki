@@ -1,3 +1,6 @@
+# Windows Server Core OS
+
+
 Introduction
 This guide will take you through the steps of deploying and configuring Enterprise Dashboards for Windows Servers
 
@@ -45,6 +48,7 @@ c. Logical Disk (Server)
 d. Network Adapter (Server)
 e. Health Service
 Then Click **Ok**
+
 ![image](https://github.com/user-attachments/assets/4f523c89-c3ee-4a59-a4ee-0a9b7c7bd480)
 
 9. Check Query formula written and click **Ok**
@@ -55,3 +59,110 @@ Then Click **Ok**
 
 11. Confirm Group members includes all objects that were mentioned in dynamic rules.
 ![image](https://github.com/user-attachments/assets/44360c05-c0a1-4da6-8d77-ce5b584b7a1a)
+
+
+
+
+**Step 2: Modify Sync Rule
+Enterprise Dashboards sync rule need to be modified to include new group created. the sync rule later, will start populating group members state information to EnterpriseDashbaord Database. follow below steps to add group to Sync Rule
+
+Open SCOM Console, browse to Authoring Tab and select Management Pack Objects --> Rules
+![image](https://github.com/user-attachments/assets/622db1c1-3db5-4a33-9bc6-a5d0a5eb7220)
+
+
+Change Scope to be All Management Servers Resource Pool and then click Ok
+![image](https://github.com/user-attachments/assets/ce423952-1a8e-44ee-88cc-6f5b50356449)
+
+Right click on MSDashboards Unified Sync Engine for Multiple Groups and select Overrides --> Override the Rule --> For All objects of class: All Management Servers Resource Pool
+
+![image](https://github.com/user-attachments/assets/eb34c711-6f19-4022-9a33-5bf8658bef40)
+
+
+In Override Rule properties, Ensure the following overrides enabled:
+a. Enabled = True
+b. GroupList includes "Windows Dashboard Group"
+c. SQLServer = <SQL Instance hosting EnterpriseDashboards Database>
+
+![image](https://github.com/user-attachments/assets/1ad58b28-5a98-42c1-aa1b-8b8d2bc8ff43)
+
+Click on Ok
+
+
+**Step 3: Confirm Group populates information to EnterpriseDashboard Database**
+
+
+Using SQL Management Studio, Open EnterpriseDashboard Database and expand Tables.
+ensure WindowsDashbaordGroup table is created.
+right click on the table and click on Select Top 1000 Rows. confirm results.
+
+![image](https://github.com/user-attachments/assets/88074ad7-02eb-4fd6-bd43-30ee90df7dcc)
+
+**Step 4: Import Dashboard Template File**
+Following steps need to be applied on your desktop or Report server. make sure you have Power BI desktop installed (RS Version). you can download it from Power BI Report Server if you have required permissions.
+
+![image](https://github.com/user-attachments/assets/1f1ee1a7-96de-43a2-b16e-31a677930966)
+
+Download Windows Server Core OS Power BI Template
+
+[Windows Servers Dashboard-5f954f9b-6076-453b-aeea-b75dcc59af4c.zip](https://github.com/user-attachments/files/20101399/Windows.Servers.Dashboard-5f954f9b-6076-453b-aeea-b75dcc59af4c.zip)
+
+Open Template file
+
+![image](https://github.com/user-attachments/assets/3b341960-c5db-4859-851d-924e959725a6)
+
+
+Insert required parameters then click Load notes
+
+![image](https://github.com/user-attachments/assets/fbc7bc34-3720-487b-8879-d5e9ef9b6c40)
+
+
+Dashboard will start connecting to Operations Manager Databases and load required information to build visualizations
+
+![image](https://github.com/user-attachments/assets/4571a9d6-02f1-404c-9e81-8847b8384dd9)
+
+
+Finally, you will have the dashboard running
+
+![image](https://github.com/user-attachments/assets/1591c8cd-fc62-47c4-8931-047e1d645b84)
+
+
+***
+
+**Step 5: Save Dashboard to Power BI Report Server**
+Once the dashboard is ready to be published, follow below steps.
+
+On Power BI Desktop, select File --> Save As --> Power BI Report Server
+
+![image](https://github.com/user-attachments/assets/b5091612-b735-42b1-8391-efb9b0311be9)
+
+Select or Type in Power BI Report Server Name and click Ok
+
+![image](https://github.com/user-attachments/assets/01fa5d0b-a48d-4a67-bd15-ab94d01aee8a)
+
+Open Power BI Report Server URL and Select published Dashboard
+
+![image](https://github.com/user-attachments/assets/e2c906ac-5c2b-472b-bd95-c57b974b3588)
+
+
+
+**Step 6: Configure Data Source Settings**
+
+Data Sources does not have the real time information as it need to be configured after we published the dashboards. to do that, follow below steps:
+
+On Power BI Report Server Web URL, Browse to Dashboard file location [DON'T OPEN IT].
+On the file corner, click on "..." and select Manage
+
+![image](https://github.com/user-attachments/assets/78b94a27-77b6-4225-8959-39c974ae9d46)
+
+In Manage Tab, Select Data Sources
+Type required credentials to connect to EnterpriseDashboards DB and click Test to verify connectivity
+
+![image](https://github.com/user-attachments/assets/8a1eb508-e03d-4bd3-a6d4-3e21a19a601e)
+
+scroll down and do the same for OperationsManagerDW Database.
+
+![image](https://github.com/user-attachments/assets/950972e3-110f-457e-b6ad-806f73751eb5)
+
+Confirm Test Connection is successful and click Save
+
+
