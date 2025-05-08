@@ -209,3 +209,120 @@ Then Click Ok
 Download Hyper-V Dashboard Power BI Template
 
 [Hyper-V Dashboard-6259a8a7-97d8-4ac2-b31e-d0a16df39042.zip](https://github.com/user-attachments/files/20101515/Hyper-V.Dashboard-6259a8a7-97d8-4ac2-b31e-d0a16df39042.zip)
+
+
+***
+
+# Operations Manager Health Dashboard
+
+Group name "OpsMgr Dashboard Group"
+
+Add Following Classes by selecting class name and then Insert
+a. Data Warehouse Database
+b. Operations Database
+c. Operations Manager Management Group
+d. Health Service Watcher
+e. Management Server Agent
+f. Microsoft Audit Collection Services Collector
+g. Microsoft Audit Collection Services Forwarder
+
+![image](https://github.com/user-attachments/assets/4ba1af86-a8fb-4a4d-b591-a4121a60d7a4)
+
+Download Operations Manager Dashboard Power BI Template
+
+[Operations Manager Dashboard-d24a842d-4170-4e1e-9fcb-fdb4a745460b.zip](https://github.com/user-attachments/files/20101547/Operations.Manager.Dashboard-d24a842d-4170-4e1e-9fcb-fdb4a745460b.zip)
+
+***
+
+# Microsoft SQL Server
+
+Group name "SQL Dashboard Group" 
+
+
+Add Following Classes by selecting class name and then Insert
+a. MSSQL on Windows: DB Engine
+b. MSSQL on Windows: Database
+c. MSSQL on Windows: Agent
+d. MSSQL on Windows: Agent Job
+e. MSSQL on Windows: Local Discovery Seed
+f. SQL Server Availability Group
+g. Generic SQL Server Availability Replica
+h. Generic SQL Server Database Replica
+
+![image](https://github.com/user-attachments/assets/f502e945-45df-4979-a3cc-692fb5f9e578)
+
+
+[SQL Server Dashboard-6da7d3a1-baed-4db5-8014-c7c46fede48b.zip](https://github.com/user-attachments/files/20101558/SQL.Server.Dashboard-6da7d3a1-baed-4db5-8014-c7c46fede48b.zip)
+
+
+
+***
+
+# Windows Cluster Services Dashboard
+
+Group name "Cluster Dashboard Group" 
+
+Add Following Classes by selecting class name and then Insert
+a. Window Cluster
+b. Monitoring Cluster Service
+c. Cluster Disk
+d. Cluster Network
+e. Cluster Node
+f. Cluster Resource Group
+g. Cluster Shared Volume
+h. Cluster Node Role
+
+
+[Windows Cluster Services-b764fd55-aabe-43b0-9be1-48e4cab5b7b7.zip](https://github.com/user-attachments/files/20101573/Windows.Cluster.Services-b764fd55-aabe-43b0-9be1-48e4cab5b7b7.zip)
+
+
+***
+
+# MS Exchange Server
+
+This Management Pack will add new rule in SCOM to collect Exchange Mail Flow (Mails Sent/Received). This is essential part of exchange dashboard. please download and import to SCOM below Management Pack
+
+[EnterpriseDashboard.Exchange.Queue.Monitoring-47845391-5d96-4046-8b51-262da40724a8.zip](https://github.com/user-attachments/files/20101582/EnterpriseDashboard.Exchange.Queue.Monitoring-47845391-5d96-4046-8b51-262da40724a8.zip)
+
+Group name "EX Dashboard Group"
+
+Add Following Classes by selecting class name and then Insert
+a. Exchange 2013 Customer Touch Point
+b. Exchange 2013 Key Dependency
+c. Exchange 2013 Organization
+d. Exchange 2013 Server
+e. Exchange 2013 Server Resource
+f. Exchange 2013 Service Component
+g. Exchange 2013 Service Perspective
+h. Exchange 2013 Windows Service
+
+![image](https://github.com/user-attachments/assets/28363cae-d95c-4d6a-9267-0ad91261ab2c)
+
+[MS Exchange Dashboard-4cb49b93-f7cd-4dd9-9300-2198e19270b7.zip](https://github.com/user-attachments/files/20101591/MS.Exchange.Dashboard-4cb49b93-f7cd-4dd9-9300-2198e19270b7.zip)
+
+
+***
+
+# SharePoint Server Dashboard
+
+Group name "SharePoint Dashboard Group" 
+
+Add Following Classes by selecting class name and then Insert
+a. SharePoint Farm
+b. SharePoint Server
+c. SharePoint Component
+d. SharePoint Service
+e. Base Class of Shared Service
+f. SPHA Rule
+g. WebApplication Service in SPService
+
+[SharePoint Services Dashboard-07f2c9cd-dfe1-4d0b-b855-d00e5ff3f232.zip](https://github.com/user-attachments/files/20101597/SharePoint.Services.Dashboard-07f2c9cd-dfe1-4d0b-b855-d00e5ff3f232.zip)
+
+
+
+
+
+
+
+
+
