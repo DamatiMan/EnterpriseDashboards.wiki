@@ -1,7 +1,7 @@
-Introduction
+**Introduction**
 System Center Enterprise Dashboards solution is built on top of Power BI Reporting Services. Power BI Report Server is an on-premises report server with a web portal in which you display and manage reports and KPIs. Along with it come the tools to create Power BI reports, paginated reports, mobile reports, and KPIs. Your users can access those reports in different ways: viewing them in a web browser or mobile device, or as an email in their in-box.
 
-Download Power BI Reporting Server
+**Download Power BI Reporting Server**
 https://powerbi.microsoft.com/en-us/report-server/ 
 
 Before you install Power BI Report Server
@@ -12,12 +12,12 @@ https://powerbi.microsoft.com/en-us/pricing/
 Power BI Report Server is included with SQL Server Enterprise with Software Assurance.
 https://community.powerbi.com/t5/Report-Server/Power-BI-Report-Server-pricing/td-p/257441 
 
-Power BI License
+**Power BI License**
 you can find Power BI Report Server Activation Key at Volume Licensing as below screenshot.
 
 ![image](https://github.com/user-attachments/assets/40d2ba18-4e4f-4fe7-a3cc-bb24029a14a7)
 
-Install Power BI Report Server
+**Install Power BI Report Server**
 1- Browse to Power BI Report Server Download page
 2- Download PowerBIReportServer.exe and PBIDesktopRS_Version.msi
 ![image](https://github.com/user-attachments/assets/161f9339-7c7b-40a8-b571-2e36dcdd584b)
