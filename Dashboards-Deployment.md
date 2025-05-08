@@ -20,6 +20,7 @@ Enterprise Dashboards scope is defined based on Operations Manager Group for eac
 1. Open SCOM Console, browse to Authoring --> Groups
 
 2. right Click on Groups and select Create a new Group
+
 ![image](https://github.com/user-attachments/assets/2c7bf7da-572c-493e-8fa0-f5a4bdf73b3b)
 
 3. In Create Group Wizard, Type Group name "Windows Dashboard Group" and in Management Pack destination, click on New
