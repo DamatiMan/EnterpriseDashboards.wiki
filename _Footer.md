@@ -1,0 +1,1 @@
+This solution is provided as-is without warranty of any kind. For additional details, customization guidance, and the latest updates, please refer to the official documentation or consult with your Microsoft representative.
