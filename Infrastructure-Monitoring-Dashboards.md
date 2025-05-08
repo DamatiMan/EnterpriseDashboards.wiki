@@ -66,10 +66,7 @@ This management pack has one Rule named "MSDashboards Unified Sync Engine for Mu
 The rule i disabled by default. Engineers need to create an override to enable and specify Groups which will be used in Infrastructure Dashboards.
 
 **Note:**
-You should follow the exact naming convention for Dashboard Group names as these groups are translated into SQL Tables and table names are hard coded in all Dashboard files! To avoid typing errors you can use the following PowerShell command to get the list of groups
-$grp='';Get-SCOMGroup |where {$_.Displayname -match ' Dashboard Group$'}|?{$grp+=$_.Displayname+";"};$grp.Substring(0,$grp.Length-1)
-Sample output, your results might be different depending on the implementation
-AD Dashboard Group;Windows Dashboard Group;Ex Dashboard Group;SQL Dashboard Group
+You should follow the exact naming convention for Dashboard Group names as these groups are translated into SQL Tables and table names are hard coded in all Dashboard files!
 
 **Import EnterpriseDashboard.mp Management Pack**
 
