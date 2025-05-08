@@ -1,6 +1,5 @@
 # Windows Server Core OS
 
-
 Introduction
 This guide will take you through the steps of deploying and configuring Enterprise Dashboards for Windows Servers
 
@@ -166,3 +165,47 @@ scroll down and do the same for OperationsManagerDW Database.
 Confirm Test Connection is successful and click Save
 
 
+***
+
+
+
+***
+
+
+***
+
+
+# Active Directory Domain Services
+
+Dashboard Group: AD Dashboard Group.
+
+Add Following Classes by selecting class name and then Insert
+a. Active Directory Domain
+b. Active Directory Domain Controller Computer Role
+c. Active Directory Service Component
+d. Active Directory Topology Root
+
+![image](https://github.com/user-attachments/assets/95106bc6-d908-4702-8f07-d21ea9788c14)
+
+
+Download Active Directory Dashboard Power BI Template
+
+[Active Directory Domain Services-ddaa0c5c-08e2-4872-95b7-7927eb2a5ec5.zip](https://github.com/user-attachments/files/20101493/Active.Directory.Domain.Services-ddaa0c5c-08e2-4872-95b7-7927eb2a5ec5.zip)
+
+
+***
+# Hyper-V Dashboard Deployment
+
+Group name "HyperV Dashboard Group" 
+
+Add Following Classes by selecting class name and then Insert
+a. Server running Hyper-V
+b. Hyper-V Virtual Hard Disk
+c. Hyper-V Virtual Machine
+Then Click Ok
+
+![image](https://github.com/user-attachments/assets/25896e80-08b0-456b-90d1-3efaf9e28d68)
+
+Download Hyper-V Dashboard Power BI Template
+
+[Hyper-V Dashboard-6259a8a7-97d8-4ac2-b31e-d0a16df39042.zip](https://github.com/user-attachments/files/20101515/Hyper-V.Dashboard-6259a8a7-97d8-4ac2-b31e-d0a16df39042.zip)
