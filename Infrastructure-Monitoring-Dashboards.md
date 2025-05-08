@@ -73,19 +73,24 @@ You should follow the exact naming convention for Dashboard Group names as these
 follow below steps to import Enterprise Dashboard Management Pack and look which rule
 1- Download Management Pack file:
 [EnterpriseDashboard-e2bec151-8582-4e2b-a11b-4f5312eadf65.zip](https://github.com/user-attachments/files/20101240/EnterpriseDashboard-e2bec151-8582-4e2b-a11b-4f5312eadf65.zip)
+
 2- Open SCOM Console --> Administration tab and then browse to Management Packs --> Installed Management Packs
 ![image](https://github.com/user-attachments/assets/f01986c2-1bcd-44b9-bb22-b53b57511a83)
+
 3- Right click on Management Packs and click on Import Management Packs
 ![image](https://github.com/user-attachments/assets/d05af774-e148-4d5b-8ee9-19f9502fee32)
+
 4- Click on Add and select Add from Disk
 ![image](https://github.com/user-attachments/assets/4405d0ca-5676-4d15-9a1e-e14580b32b51)
+
 5-On Online Catalog Connection warning click No
 ![image](https://github.com/user-attachments/assets/276b1dd1-6d9d-4490-9ebc-dcb37967fd74)
+
 6-Locate EnterpriseDashboard.mp file and click Open
 ![image](https://github.com/user-attachments/assets/7128a2c5-3d71-4c23-b307-4ed7b8177a81)
+
 7- Click on Install to import management pack
 ![image](https://github.com/user-attachments/assets/d7638656-bffb-4932-8028-430acf3f5926)
-
 
 
 **Review and Enable MP Sync Rule**
