@@ -15,35 +15,25 @@ With System Center Enterprise Dashboard, you can visualize all components monito
 ![image](https://github.com/user-attachments/assets/d1f92c2a-b083-4b1f-8cf8-d052f4c72385)
 
 # Create EnterpriseDashboards Database
-
 How to implement the Enterprise Dashboards Database
 Run the database creation script also mentioned below. The script will help in deploying the database in an automated way.
-
 `# Copyright (c) 2020 Microsoft Corporation. All rights reserved.`
-`#`
 `# THIS CODE IS MADE AVAILABLE AS IS, WITHOUT WARRANTY OF ANY KIND. THE ENTIRE RISK`
 `# OF THE USE OR THE RESULTS FROM THE USE OF THIS CODE REMAINS WITH THE USER.`
-
 `#Import SQL Server Module called SQLPS`
 `Import-Module SQLPS -DisableNameChecking`
- 
 `#Your SQL Server Instance Name. If default leave it blank`
-
 `#enumerate sql instances`
 `$instances=(Get-WmiObject -ComputerName "localhost" win32_service | where {$_.name -like "MSSQLSERVER*"}).name`
 `Write-host "The instances you have on the server are = $instances"`
 `$Inst = read-host 'Please enter the instance name, for default instance just enter to continiue' `
-
 `#foreach ($i in $instances){`
-
 `#if ($inst -ne $i -or $Inst -ne $null) {write-host "no valid instance" $null}`
 `#}`
-
 `try{`
 `$Srvr = New-Object -TypeName Microsoft.SqlServer.Management.Smo.Server -ArgumentList $Inst`
 `$dbs=$srvr.databases.name`
 `$DBName = "EnterpriseDashboards"`
-
 `if($dbs -eq $DBName ) {  write-host "The database $DBName already exists!!!" -foregroundcolor "red" ;exit }`
 `Else {$db = New-Object -TypeName Microsoft.SqlServer.Management.Smo.Database($Srvr, $DBName);`
       `$db.Create();`
@@ -51,11 +41,14 @@ Run the database creation script also mentioned below. The script will help in d
        `$db.Alter();`
       `write-host "The $DBName database is succesfully created!!!" -foregroundcolor "magenta"`
       `$dbname.size}`
-		
 `#Confirm, list databases in your current instance`
 `$Srvr.Databases |Select Name, recoverymodel,owner, CreateDate,size|ft -auto`
-
 `}`
-
 `catch {write-host "This Instance doesn't exists!!!" -foregroundcolor "cyan"}`
+
+**Confirm Database created successfully in SQL DB Engine.**
+![image](https://github.com/user-attachments/assets/d49abf5d-dfa8-456a-9fc3-cbbf75bfb47e)
+
+**Configure Database Users**
+Make sure required Service Account have DB Owner Access to this Database.
 
